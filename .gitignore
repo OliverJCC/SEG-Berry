@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.dist-info/
+
+# Envs
+.venv/
+venv/
+env/
+.conda/
+
+# Streamlit
+.streamlit/
+
+# Datos generados
+data/captures/
+data/masks/
+data/results/
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+
+# Pesos (recomendado no subirlos)
+weights/*.pt
+weights/*.pth
+weights/*.onnx
+
+# OS
+.DS_Store
+Thumbs.db

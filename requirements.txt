@@ -1,0 +1,8 @@
+streamlit
+opencv-contrib-python
+numpy
+pandas
+pillow
+scipy
+torch
+torchvision

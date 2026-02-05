@@ -1,0 +1,3 @@
+[submodule "external/MobileSAM"]
+	path = external/MobileSAM
+	url = https://github.com/ChaoningZhang/MobileSAM.git
